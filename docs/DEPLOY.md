@@ -121,6 +121,13 @@ rm -f data/lernraum.db-wal data/lernraum.db-shm
 docker compose start app
 ```
 
+### Umzug auf einen anderen Server
+
+1. Auf dem alten Server sichern: `docker compose stop app`, dann `data/lernraum.db` und `.env` kopieren (z. B. per `scp`).
+2. Auf dem neuen Server Schritte 1–2 oben (DNS auf die neue IP, Repo klonen), die `.env` nach `/opt/lernraum/.env` und die Datenbank nach `/opt/lernraum/data/lernraum.db` legen, `chown 1000:1000 data`.
+3. `./scripts/setup-vps.sh` nur ausführen, wenn sich Traefik-Anbindung oder Domain geändert haben (sonst bleibt die alte `.env`), danach `./scripts/deploy.sh`.
+4. Mit derselben `.env` bleiben Passwort, Token und Claude-Connector gültig; bei neuer Domain den Connector in claude.ai mit der neuen URL neu verbinden.
+
 ## Konfiguration (`.env`)
 
 | Variable | Bedeutung |

@@ -8,12 +8,12 @@ Persönliches Lerntool für Fächer, Lernseiten und Quizze – **eingespeist von
 
 - **Fächer → Ordner → Lernseiten** in beliebiger Tiefe (z. B. *Sport › Sporttheorie › Stunde 1–5*) plus **allgemeine Seiten** ohne Fach
 - **Lernseiten** mit Themen (Inhaltsverzeichnis mit Scroll-Spy), **Lesefortschritt pro Thema**, Merke-/Definition-/Beispiel-/Tipp-/Achtung-Blöcken, Tabellen, Formeln (KaTeX), Diagrammen (Mermaid) und aufklappbaren Lösungen
-- **Quizze** (Multiple Choice, Wahr/Falsch, Freitext): im Fokusmodus mit Tastatur spielen, Ergebnis speichern, falsche Fragen wiederholen; Fragen korrigieren, umsortieren, löschen – aber nicht in der Oberfläche erstellen
+- **Quizze** (Multiple Choice, Wahr/Falsch, Freitext): im Fokusmodus mit Tastatur spielen, Antworten bei jedem Durchlauf neu gemischt, Ergebnis speichern, falsche Fragen wiederholen; Fragen korrigieren, umsortieren, löschen – aber nicht in der Oberfläche erstellen
 - **Eingang** für alles, was Claude einspeist (Badge in der Seitenleiste, aktualisiert sich live)
 - **Verwalten**: Baumtabelle mit Drag & Drop, Mehrfachauswahl, „Verschieben nach…“, Umbenennen, Löschen mit 10-Sekunden-Rückgängig, „+ Fach“ und „+ Ordner“
 - **⌘K-Suche** über Titel, Themen und Inhalte (SQLite FTS5, findet auch Wortteile)
 - **Dunkler Modus als Standard**, heller Modus per Schalter; Desktop und Mobil
-- **Claude-Anbindung** per MCP-Connector (OAuth-Login) oder REST-API
+- **Claude-Anbindung** per MCP-Connector (OAuth-Login) oder REST-API; beim Einspeisen werden Mermaid-Diagramme geprüft (fehlerhafte abgelehnt) und Quizze auf erratbare Muster untersucht (Hinweise an Claude)
 
 | Lernseite | Quiz | Verwalten |
 |---|---|---|
