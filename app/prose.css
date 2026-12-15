@@ -1,10 +1,11 @@
 /* =====================================================================
    Rendered learning-page content (HTML from lib/content/markdown.ts).
-   Values follow screen 3a: 16px/1.7 body, serif H2 28px, 640px measure.
+   Based on screen 3a: 16px/1.7 body, serif H2 28px; widened to a 760px text measure,
+   tables use the full article width (up to 878px).
    ===================================================================== */
 
 .prose {
-  --measure: 640px;
+  --measure: 760px;
   color: var(--text-2);
   font-size: 16px;
   line-height: 1.7;
@@ -139,6 +140,10 @@
 }
 
 /* Tables */
+.prose > .table-wrap {
+  /* Tables get the full article width, not just the text measure. */
+  max-width: none;
+}
 .prose .table-wrap {
   overflow-x: auto;
   border: 1px solid var(--l-07);
@@ -198,7 +203,7 @@
 
 .prose > .callout,
 .prose > .mermaid-block {
-  /* 640px content + padding + border, as rendered in the design */
+  /* text measure + padding + border */
   max-width: calc(var(--measure) + 38px);
 }
 

@@ -75,10 +75,10 @@
   display: flex;
   flex: 1;
   min-height: 0;
-  /* Article + topic column stay together on screens wider than the 1280 px design:
-     article padding + widest content (callouts, 640 + 38) + aside. */
+  /* Article + topic column stay together on wide screens:
+     article padding + widest content (tables, 878) + aside. */
   width: 100%;
-  max-width: calc(56px + 678px + 56px + 278px);
+  max-width: calc(56px + 878px + 56px + 278px);
   margin-inline: auto;
 }
 .article {
@@ -238,11 +238,11 @@
   gap: 28px;
   /* Same column as the reading page (.body), so content lines up with its article. */
   width: 100%;
-  max-width: calc(56px + 678px + 56px + 278px);
+  max-width: calc(56px + 878px + 56px + 278px);
   margin-inline: auto;
 }
 .folder > * {
-  max-width: 788px;
+  max-width: 878px;
 }
 .folderHead {
   display: flex;
